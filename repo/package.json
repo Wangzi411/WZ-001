@@ -1,0 +1,19 @@
+{
+  "name": "washi-tape-generator",
+  "version": "1.0.0",
+  "description": "手账纸胶带生成器 - 用图案、重复间距和颜色生成纸胶带预览",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "pinia": "^2.1.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0"
+  }
+}
